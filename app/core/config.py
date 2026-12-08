@@ -26,7 +26,7 @@ class Settings(BaseSettings):
 	access_token_expire_minutes: int = 30
 	demo_users: str = Field(default="")
 	# Filesystem directory where blog hero images are written. In production this
-	# is a Dokploy bind volume mounted on the API service (env BLOG_IMAGES_PATH);
+	# is a bind volume mounted on the API service (env BLOG_IMAGES_PATH);
 	# locally it defaults to a repo-relative folder.
 	blog_images_path: str = Field(default="blog_images")
 	# Filesystem directory where trainer/member profile images are written. Same
